@@ -1,5 +1,3 @@
-# File format basics
-
 The ideas every format page relies on. The full version is in [research/01-foundations.md](https://github.com/Jawal23/CSC360-Group7/blob/main/research/01-foundations.md).
 
 ## What an image file is
