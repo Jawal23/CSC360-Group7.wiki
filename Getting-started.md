@@ -1,5 +1,3 @@
-# Getting started
-
 ## What you need
 
 Java 17 or newer. The code uses only the JDK, so there is nothing else to install. Check your version with `java -version`.
