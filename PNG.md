@@ -1,5 +1,3 @@
-# PNG
-
 PNG (Portable Network Graphics) stores an image without losing any detail. A file is an 8 byte signature followed by a list of chunks. The pixel rows are filtered, compressed with zlib and stored in IDAT chunks. Full report: [research/02-png.md](https://github.com/Jawal23/CSC360-Group7/blob/main/research/02-png.md)
 
 ## Our sample file
