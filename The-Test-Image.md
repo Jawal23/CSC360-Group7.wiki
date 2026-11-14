@@ -1,5 +1,3 @@
-# The test image
-
 All three sample files are made from the same image, called T16, so their sizes can be compared fairly. It is built by `TestImage` in `src/imgformats/`.
 
 ## Definition
